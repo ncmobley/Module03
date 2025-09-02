@@ -1,0 +1,113 @@
+body {
+    font-family: "Times New Roman", 'Times New Roman', Times, serif;
+    margin: 10px auto;
+    width: 900px;
+    line-height: 1.5;
+    color: #000;
+    background-image: url("WidgetCoLogo.gif");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center 224px;
+}
+
+
+header {
+    text-align: center;
+    font-size: 16px;
+    font-variant: small-caps;
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+    border-right: 18px solid #000;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+    padding-top: 0px;
+    margin-top: 0px;
+}
+
+
+aside {
+    float: right;
+    width: 150px;
+    font-size: 15px;
+    border-right: 18px solid #444466;
+    padding: 0px 15px 0px;
+    margin-left: 15px;
+    text-align: right;
+    line-height: 20px;
+}
+
+
+aside::first-line {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+h1 {
+    font-size: 38px;
+    font-weight: bold;
+    margin: 30px 0; 
+    text-align: left;
+    display: inline-block;
+    width: 650px;
+    line-height: 46px;
+}
+
+
+h2 {
+    font-size: 24px;
+    font-style: italic;
+    text-align: center;
+    padding: 0px 0px 0px 0px;
+    margin-left: 85px;
+    margin-right: 85px;
+    margin-top: 35px;
+    line-height: 24px;
+}
+
+
+p {
+    font-size: 16.5px;
+    text-align: justify;
+    margin-bottom: 15px;
+    margin-left: 85px;
+    margin-right: 85px;
+}
+
+
+section {
+    border: 2px solid green;
+    background-color: #ffffee;
+    border-left: 35px solid green;
+    padding: 10px;
+    padding-left: 18px;
+    margin: 20px 85px;
+    text-align: justify;
+    font-size: 17px;
+    line-height: 18px;
+}
+
+
+section a {
+    color: blue;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+
+footer {
+    font-size: 14px; 
+    font-style: italic;
+    text-align: right;
+    border-top: 1px solid #888;
+    color: #aaa;
+    padding-top: 5px;
+    margin-top: 20px;
+}
+
+
+footer a {
+    font-style: italic;
+    color: #858585;
+    text-decoration: underline;
+}
