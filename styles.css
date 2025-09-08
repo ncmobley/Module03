@@ -17,7 +17,7 @@ header {
     font-variant: small-caps;
     border-top: 1px solid black;
     border-bottom: 1px solid black;
-    border-right: 18px solid #000;
+    border-right: 18px solid purple;
     margin-right: 18px;
 }
 
@@ -26,7 +26,7 @@ aside {
     float: right;
     width: 150px;
     font-size: 15px;
-    border-right: 18px solid #444466;
+    border-right: 18px solid purple;
     padding: 5px 15px 0px;
     text-align: right;
     line-height: 20px;
@@ -72,9 +72,9 @@ p {
 
 
 section {
-    border: 2px solid green;
+    border: 2px solid red;
     background-color: #ffffee;
-    border-left: 35px solid green;
+    border-left: 35px solid red;
     padding: 10px;
     padding-left: 18px;
     margin: 20px 85px;
